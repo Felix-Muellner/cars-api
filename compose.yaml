@@ -4,7 +4,7 @@
 # This database is separate from the Codespace's development database.
 services:
   db:
-    image: postgres:18
+    image: postgres:19
     environment:
       # local-only database, so this password is not a secret
       POSTGRES_USER: cars
